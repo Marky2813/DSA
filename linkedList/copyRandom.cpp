@@ -24,6 +24,7 @@ struct Node {
 Node* copyRandomList(Node* head)
 {
  auto ptr = head; 
+ if(!ptr) return nullptr;
  while(ptr) {
   auto newNode = new Node(ptr->val);
   newNode->next = ptr->next; 
@@ -38,11 +39,19 @@ Node* copyRandomList(Node* head)
 
  while(ptr) {
   (ptr->next)->random = ptr->random?(ptr->random)->next:NULL; 
-  tail->next=tail->next?tail->next->next:NULL;
-  tail=tail->next;
   ptr=ptr->next->next; 
+}
+ptr = head; 
+tail= dummy->next;
+while(ptr) {
+  ptr->next = ptr->next->next; 
+  tail->next=tail->next?tail->next->next:NULL;
+  ptr=ptr->next;
+  tail=tail->next;
  }
- return dummy->next;  
+ head = dummy->next;
+ delete dummy;
+ return head;  
 }
 
 int main()
@@ -123,4 +132,4 @@ int main()
     cout << out;
 
     return 0;
-}
+      }
