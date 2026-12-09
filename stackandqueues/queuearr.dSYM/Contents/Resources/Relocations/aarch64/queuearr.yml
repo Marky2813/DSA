@@ -1,0 +1,16 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sarthaknarula/DSA/stackandqueues/queuearr'
+relocations:
+  - { offset: 0x24C3, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x10D6E, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x26E2, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_queuearr.cpp, symObjAddr: 0x3B8, symBinAddr: 0x100000A54, symSize: 0x14 }
+  - { offset: 0x26F9, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x37C, symBinAddr: 0x100000A18, symSize: 0x3C }
+  - { offset: 0x2717, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x2B4, symBinAddr: 0x100000954, symSize: 0xC4 }
+  - { offset: 0x275D, size: 0x8, addend: 0x0, symName: __ZN5QueueC1Ev, symObjAddr: 0x280, symBinAddr: 0x100000920, symSize: 0x34 }
+  - { offset: 0x2781, size: 0x8, addend: 0x0, symName: __ZN5Queue4showEv, symObjAddr: 0x1A8, symBinAddr: 0x100000848, symSize: 0xD8 }
+  - { offset: 0x27B8, size: 0x8, addend: 0x0, symName: __ZN5Queue7getSizeEv, symObjAddr: 0x190, symBinAddr: 0x100000830, symSize: 0x18 }
+  - { offset: 0x27E0, size: 0x8, addend: 0x0, symName: __ZN5Queue4lastEv, symObjAddr: 0x154, symBinAddr: 0x1000007F4, symSize: 0x3C }
+  - { offset: 0x2808, size: 0x8, addend: 0x0, symName: __ZN5Queue5firstEv, symObjAddr: 0x118, symBinAddr: 0x1000007B8, symSize: 0x3C }
+  - { offset: 0x2830, size: 0x8, addend: 0x0, symName: __ZN5Queue3popEv, symObjAddr: 0xAC, symBinAddr: 0x10000074C, symSize: 0x6C }
+  - { offset: 0x2858, size: 0x8, addend: 0x0, symName: __ZN5Queue4pushEi, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0xAC }
+...
